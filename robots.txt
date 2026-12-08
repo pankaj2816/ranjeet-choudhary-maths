@@ -1,5 +1,7 @@
 User-Agent: *
 Allow: /
-Disallow: /ranjeet-choudhary-maths/admin
+Disallow: /ranjeet-choudhary-maths/admin/
+Disallow: /admin/
 
+Host: https://pankaj2816.github.io/ranjeet-choudhary-maths
 Sitemap: https://pankaj2816.github.io/ranjeet-choudhary-maths/sitemap.xml
