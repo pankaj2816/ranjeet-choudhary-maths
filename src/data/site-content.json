@@ -2,7 +2,7 @@
   "settings": {
     "teacherName": "Ranjeet Choudhary",
     "tagline": "Mathematics Teacher • 8+ Years Experience",
-    "bioShort": "Clear, step-by-step Mathematics for Class 10, 11 and 12: Algebra, Calculus, Trigonometry and Probability, taught from first principles for CBSE Boards and JEE Main.",
+    "bioShort": "Clear, step-by-step Mathematics for Class 9, 10, 11 and 12: Algebra, Calculus, Trigonometry and Probability, taught from first principles for CBSE Boards and JEE Main.",
     "experienceYears": 8,
     "centersCount": 3,
     "studentsCount": "5,000+",
@@ -16,47 +16,47 @@
     "coachingCenters": [
       {
         "id": "center-1",
-        "name": "Catalyst Career Institute",
-        "location": "Central Campus, Sector 14",
+        "name": "Gayatri Shiksha Niketan",
+        "nameHi": "गायत्री शिक्षा निकेतन",
+        "location": "Nagar, Deeg",
+        "locationHi": "नगर, डीग",
         "address": "",
-        "batches": "Class 12 Maths: Boards + JEE Main",
-        "schedule": "Mon, Wed, Fri (4:00 PM – 7:30 PM)",
-        "contactNumber": "+91 84321 75507",
-        "locationHi": "सेंट्रल कैंपस, सेक्टर 14",
-        "batchesHi": "कक्षा 12 गणित: बोर्ड + JEE मेन",
-        "scheduleHi": "सोम, बुध, शुक्र (शाम 4:00 – 7:30)",
-        "nameHi": "कैटलिस्ट करियर इंस्टीट्यूट"
+        "batches": "Mathematics",
+        "batchesHi": "गणित",
+        "schedule": "",
+        "scheduleHi": "",
+        "contactNumber": "+91 84321 75507"
       },
       {
         "id": "center-2",
-        "name": "Apex Science Academy",
-        "location": "North Wing, Model Town",
+        "name": "Poddar Institute",
+        "nameHi": "पोद्दार इंस्टीट्यूट",
+        "location": "Laxmangarh, Alwar",
+        "locationHi": "लक्ष्मणगढ़, अलवर",
         "address": "",
-        "batches": "Class 11 Maths Foundation",
-        "schedule": "Tue, Thu, Sat (3:30 PM – 7:00 PM)",
-        "contactNumber": "+91 84321 75507",
-        "locationHi": "नॉर्थ विंग, मॉडल टाउन",
-        "batchesHi": "कक्षा 11 गणित फ़ाउंडेशन",
-        "scheduleHi": "मंगल, गुरु, शनि (दोपहर 3:30 – शाम 7:00)",
-        "nameHi": "एपेक्स साइंस एकेडमी"
+        "batches": "Mathematics",
+        "batchesHi": "गणित",
+        "schedule": "",
+        "scheduleHi": "",
+        "contactNumber": "+91 84321 75507"
       },
       {
         "id": "center-3",
-        "name": "Prerana Learning Hub",
-        "location": "South Extension Centre",
+        "name": "Vasundhra Senior Secondary School",
+        "nameHi": "वसुंधरा सीनियर सेकेंडरी स्कूल",
+        "location": "Barodamev, Alwar",
+        "locationHi": "बड़ौदामेव, अलवर",
         "address": "",
-        "batches": "Class 10 Maths Board Batch",
-        "schedule": "Sunday Special Batches (8:30 AM – 2:00 PM)",
-        "contactNumber": "+91 84321 75507",
-        "locationHi": "साउथ एक्सटेंशन केंद्र",
-        "batchesHi": "कक्षा 10 गणित बोर्ड बैच",
-        "scheduleHi": "रविवार विशेष बैच (सुबह 8:30 – दोपहर 2:00)",
-        "nameHi": "प्रेरणा लर्निंग हब"
+        "batches": "Mathematics",
+        "batchesHi": "गणित",
+        "schedule": "",
+        "scheduleHi": "",
+        "contactNumber": "+91 84321 75507"
       }
     ],
     "teacherNameHi": "रणजीत चौधरी",
     "taglineHi": "गणित शिक्षक • 8+ वर्ष अनुभव",
-    "bioShortHi": "कक्षा 10, 11 और 12 के लिए साफ़, चरण-दर-चरण गणित: बीजगणित, कलन, त्रिकोणमिति और प्रायिकता। CBSE बोर्ड और JEE मेन के लिए मूल से समझाया गया।"
+    "bioShortHi": "कक्षा 9, 10, 11 और 12 के लिए साफ़, चरण-दर-चरण गणित: बीजगणित, कलन, त्रिकोणमिति और प्रायिकता। CBSE बोर्ड और JEE मेन के लिए मूल से समझाया गया।"
   },
   "taxonomies": {
     "subjects": [
@@ -67,6 +67,7 @@
       "Mathematics"
     ],
     "classes": [
+      "Class 9",
       "Class 10",
       "Class 11",
       "Class 12",
@@ -141,18 +142,18 @@
     {
       "id": "team-1",
       "name": "Ranjeet Choudhary",
-      "role": "Mathematics Teacher, Class 10, 11 & 12",
+      "role": "Mathematics Teacher, Class 9, 10, 11 & 12",
       "designation": "B.Sc., B.Ed., M.Sc. (Mathematics) · 8+ Years Experience",
       "specialization": "Algebra, Calculus, Trigonometry & Probability",
-      "experience": "8+ years teaching Class 10, 11 and 12 Mathematics for Boards and JEE Main.",
-      "centers": "Catalyst Career Institute, Apex Science Academy & Prerana Learning Hub",
+      "experience": "8+ years teaching Class 9, 10, 11 and 12 Mathematics for Boards and JEE Main.",
+      "centers": "Gayatri Shiksha Niketan (Nagar, Deeg), Poddar Institute (Laxmangarh, Alwar) & Vasundhra Senior Secondary School (Barodamev, Alwar)",
       "image": "/images/ranjeet-photo-2.jpg",
       "bio": "Known for explaining every formula from the basics, solving examples step by step on the board, and giving graded practice so students can attempt any question with confidence.",
       "email": "rjchoudhary440@gmail.com",
-      "roleHi": "गणित शिक्षक, कक्षा 10, 11 और 12",
+      "roleHi": "गणित शिक्षक, कक्षा 9, 10, 11 और 12",
       "bioHi": "हर सूत्र को मूल से समझाने, बोर्ड पर उदाहरण चरण-दर-चरण हल करने और क्रमिक अभ्यास देने के लिए जाने जाते हैं, ताकि विद्यार्थी हर सवाल आत्मविश्वास से हल कर सकें।",
       "designationHi": "B.Sc., B.Ed., M.Sc. (गणित) · 8+ वर्ष का अनुभव",
-      "centersHi": "कैटलिस्ट करियर इंस्टीट्यूट, एपेक्स साइंस एकेडमी और प्रेरणा लर्निंग हब"
+      "centersHi": "गायत्री शिक्षा निकेतन (नगर, डीग), पोद्दार इंस्टीट्यूट (लक्ष्मणगढ़, अलवर) और वसुंधरा सीनियर सेकेंडरी स्कूल (बड़ौदामेव, अलवर)"
     }
   ],
   "updates": [
@@ -161,7 +162,7 @@
       "title": "Class 12 Calculus Revision Workshop: Integrals & Applications",
       "category": "Class Update",
       "description": "Special weekend session on integration methods, definite integral properties and area under curves before the pre-board exam.",
-      "content": "### Weekend Revision Workshop\n\nAll Class 12 students across **Catalyst**, **Apex** and **Prerana** centres should attend the Calculus revision workshop this Saturday.\n\n**Topics covered:**\n- Substitution, partial fractions and integration by parts\n- Properties of definite integrals\n- Area under curves and between two curves\n- Board-pattern 5-mark questions\n\nFormula: ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx\n\n*Please bring the Integrals formula sheet (attached) and your solved practice sheet.*",
+      "content": "### Weekend Revision Workshop\n\nAll Class 12 students should attend the Calculus revision workshop this Saturday.\n\n**Topics covered:**\n- Substitution, partial fractions and integration by parts\n- Properties of definite integrals\n- Area under curves and between two curves\n- Board-pattern 5-mark questions\n\nFormula: ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx\n\n*Please bring the Integrals formula sheet (attached) and your solved practice sheet.*",
       "date": "2026-11-21",
       "isPinned": true,
       "isPublished": true,
@@ -170,7 +171,7 @@
       "targetClass": "Class 12",
       "titleHi": "कक्षा 12 कलन रिवीज़न कार्यशाला: समाकलन और उसके अनुप्रयोग",
       "descriptionHi": "प्री-बोर्ड परीक्षा से पहले समाकलन की विधियों, निश्चित समाकल के गुणधर्मों और वक्रों के नीचे के क्षेत्रफल पर सप्ताहांत का विशेष सत्र।",
-      "contentHi": "### सप्ताहांत रिवीज़न कार्यशाला\n\n**Catalyst**, **Apex** और **Prerana** केंद्रों के सभी कक्षा 12 के विद्यार्थी इस शनिवार की कलन रिवीज़न कार्यशाला में आएँ।\n\n**शामिल विषय:**\n- प्रतिस्थापन, आंशिक भिन्न और खंडशः समाकलन\n- निश्चित समाकल के गुणधर्म\n- वक्रों के नीचे और दो वक्रों के बीच का क्षेत्रफल\n- बोर्ड पैटर्न के 5 अंक वाले प्रश्न\n\nFormula: ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx\n\n*कृपया समाकलन सूत्र शीट (संलग्न) और हल की हुई अभ्यास शीट साथ लाएँ।*",
+      "contentHi": "### सप्ताहांत रिवीज़न कार्यशाला\n\nकक्षा 12 के सभी विद्यार्थी इस शनिवार की कलन रिवीज़न कार्यशाला में आएँ।\n\n**शामिल विषय:**\n- प्रतिस्थापन, आंशिक भिन्न और खंडशः समाकलन\n- निश्चित समाकल के गुणधर्म\n- वक्रों के नीचे और दो वक्रों के बीच का क्षेत्रफल\n- बोर्ड पैटर्न के 5 अंक वाले प्रश्न\n\nFormula: ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx\n\n*कृपया समाकलन सूत्र शीट (संलग्न) और हल की हुई अभ्यास शीट साथ लाएँ।*",
       "attachmentSize": "45 KB"
     },
     {
@@ -206,31 +207,31 @@
     },
     {
       "id": "notif-4",
-      "title": "Admissions Open: New Maths Batches for Class 10, 11 & 12",
-      "category": "Important Notice",
-      "description": "New batches start next month at all three centres. Free demo class available.",
-      "content": "### New Batches\n\nAdmissions are open for the new **Class 10**, **Class 11** and **Class 12** Maths batches.\n\n- Small batches for individual attention\n- Weekly tests with detailed checking\n- Free study material and solutions\n\nSend an enquiry from the **Contact** page or message on WhatsApp to book a free demo class.",
-      "date": "2026-11-10",
+      "title": "Class 9 Maths Section Added",
+      "category": "Study Material",
+      "description": "Class 9 now has its own page with chapter notes, a formula sheet and the full chapter list.",
+      "content": "### Class 9 Maths\n\nThe website now has a **Class 9** page with everything in one place:\n\n- Concept notes for Number Systems, Polynomials, Lines and Angles and Heron's Formula\n- A formula sheet for Number Systems and Polynomials\n- The full NCERT chapter list\n\nOpen **Classes → Class 9** from the menu. More notes and papers will be added through the year.",
+      "date": "2026-12-08",
       "isPinned": false,
       "isPublished": true,
-      "targetClass": "All Classes",
-      "titleHi": "प्रवेश शुरू: कक्षा 10, 11 और 12 के नए गणित बैच",
-      "descriptionHi": "अगले महीने तीनों केंद्रों पर नए बैच शुरू। मुफ़्त डेमो क्लास उपलब्ध।",
-      "contentHi": "### नए बैच\n\nनए **कक्षा 10**, **कक्षा 11** और **कक्षा 12** गणित बैच में प्रवेश शुरू हैं।\n\n- हर विद्यार्थी पर ध्यान के लिए छोटे बैच\n- साप्ताहिक टेस्ट और विस्तृत जाँच\n- मुफ़्त अध्ययन सामग्री और समाधान\n\nमुफ़्त डेमो क्लास के लिए **संपर्क** पेज से पूछताछ भेजें या WhatsApp पर संदेश करें।"
+      "targetClass": "Class 9",
+      "titleHi": "कक्षा 9 गणित अनुभाग जोड़ा गया",
+      "descriptionHi": "अब कक्षा 9 का अपना पेज है, जिसमें अध्याय नोट्स, सूत्र शीट और पूरी अध्याय सूची है।",
+      "contentHi": "### कक्षा 9 गणित\n\nवेबसाइट पर अब **कक्षा 9** का पेज है, जिसमें सब कुछ एक जगह है:\n\n- संख्या पद्धति, बहुपद, रेखाएँ और कोण तथा हीरोन के सूत्र के कॉन्सेप्ट नोट्स\n- संख्या पद्धति और बहुपद की सूत्र शीट\n- NCERT की पूरी अध्याय सूची\n\nमेनू में **कक्षाएँ → कक्षा 9** खोलें। साल भर में और नोट्स और प्रश्न पत्र जोड़े जाएँगे।"
     },
     {
       "id": "notif-5",
       "title": "Extra Doubt Class on Sunday",
       "category": "General Announcement",
       "description": "Open doubt-clearing session for all classes this Sunday from 11 AM to 1 PM.",
-      "content": "### Doubt Class\n\nAn open doubt session will be held this **Sunday, 11:00 AM – 1:00 PM** at the Prerana Learning Hub centre.\n\nStudents of all classes can bring questions from any chapter. Please write your doubts in a notebook with the question number and book name.",
+      "content": "### Doubt Class\n\nAn open doubt session will be held this **Sunday, 11:00 AM – 1:00 PM**.\n\nStudents of all classes can bring questions from any chapter. Please write your doubts in a notebook with the question number and book name.",
       "date": "2026-11-06",
       "isPinned": false,
       "isPublished": true,
       "targetClass": "All Classes",
       "titleHi": "रविवार को अतिरिक्त डाउट क्लास",
       "descriptionHi": "इस रविवार सुबह 11 से दोपहर 1 बजे तक सभी कक्षाओं के लिए खुला डाउट सत्र।",
-      "contentHi": "### डाउट क्लास\n\nइस **रविवार, सुबह 11:00 – दोपहर 1:00** बजे प्रेरणा लर्निंग हब केंद्र पर खुला डाउट सत्र होगा।\n\nसभी कक्षाओं के विद्यार्थी किसी भी अध्याय के प्रश्न ला सकते हैं। कृपया अपने डाउट प्रश्न संख्या और पुस्तक के नाम के साथ कॉपी में लिखकर लाएँ।"
+      "contentHi": "### डाउट क्लास\n\nइस **रविवार, सुबह 11:00 – दोपहर 1:00** बजे खुला डाउट सत्र होगा।\n\nसभी कक्षाओं के विद्यार्थी किसी भी अध्याय के प्रश्न ला सकते हैं। कृपया अपने डाउट प्रश्न संख्या और पुस्तक के नाम के साथ कॉपी में लिखकर लाएँ।"
     }
   ],
   "questionPapers": [
@@ -801,10 +802,83 @@
       "descriptionHi": "बोर्ड से पहले के आखिरी हफ़्ते के लिए हर इकाई (संबंध, कलन, सदिश, त्रिविमीय, प्रायिकता) के सबसे ज़्यादा काम आने वाले सूत्र एक पेज पर।",
       "fileSize": "45 KB",
       "downloadsCount": 0
+    },
+    {
+      "id": "mat-211",
+      "title": "Class 9 Number Systems & Polynomials: Formula Sheet",
+      "subject": "Algebra",
+      "className": "Class 9",
+      "chapter": "Real Numbers & Polynomials",
+      "resourceType": "Formula Sheet",
+      "description": "Types of numbers, converting repeating decimals to p/q, laws of exponents, rationalising, the Remainder and Factor Theorems and all Class 9 algebraic identities on one page.",
+      "fileUrl": "/uploads/number_systems_polynomials_formula_sheet_class9.pdf",
+      "fileName": "Class9_Number_Systems_Polynomials_Formula_Sheet.pdf",
+      "uploadDate": "2026-12-08",
+      "isFeatured": false,
+      "titleHi": "कक्षा 9 संख्या पद्धति और बहुपद: सूत्र शीट",
+      "descriptionHi": "संख्याओं के प्रकार, आवर्ती दशमलव को p/q में बदलना, घातांक के नियम, परिमेयीकरण, शेषफल और गुणनखंड प्रमेय और कक्षा 9 की सभी बीजीय सर्वसमिकाएँ एक पेज पर।",
+      "downloadsCount": 0,
+      "fileSize": "46 KB"
     }
   ],
   "testimonials": [],
   "conceptNotes": [
+    {
+      "id": "note-class-9-number-systems",
+      "slug": "class-9-number-systems",
+      "grade": "9",
+      "chapter": 1,
+      "title": "Number Systems",
+      "summary": "Natural, whole, integer, rational and irrational numbers, decimals, and the laws of exponents.",
+      "body": "## The big idea\nEvery number you meet in school sits on the **number line**. The real numbers are made of two families: **rational** numbers, which can be written as p/q, and **irrational** numbers, which cannot.\n\n## Key ideas\n- Natural numbers N = {1, 2, 3, …}; whole numbers W = {0, 1, 2, …}; integers Z = {…, −2, −1, 0, 1, 2, …}.\n- **Rational:** p/q with p, q integers and q ≠ 0. Its decimal either **terminates** (3/8 = 0.375) or **repeats** (1/3 = 0.333…).\n- **Irrational:** the decimal never ends and never repeats, such as √2, √3 and π.\n- Between any two rational numbers there are infinitely many rational numbers.\n\n## Writing a repeating decimal as p/q\nWrite 0.474747… as a fraction.\n1. Let x = 0.4747…\n2. Two digits repeat, so multiply by 100: 100x = 47.4747…\n3. Subtract: 99x = 47, so x = **47/99**.\n\n## Laws of exponents\n| Law | Example |\n| --- | --- |\n| aᵐ × aⁿ = aᵐ⁺ⁿ | 2³ × 2² = 2⁵ |\n| aᵐ ÷ aⁿ = aᵐ⁻ⁿ | 5⁶ ÷ 5² = 5⁴ |\n| (aᵐ)ⁿ = aᵐⁿ | (3²)³ = 3⁶ |\n| a⁰ = 1 | 7⁰ = 1 |\n| a^(1/n) = ⁿ√a | 8^(1/3) = 2 |\n\n## Rationalising the denominator\n1/(√5 + √2): multiply top and bottom by (√5 − √2) to get **(√5 − √2)/3**.\n\n> **Tip:** To rationalise, multiply by the same expression with the middle sign changed.\n\n## Common mistakes\n- Saying 22/7 is π. 22/7 is rational; π is irrational.\n- Writing √(a + b) = √a + √b. This is false; try a = 9, b = 16.\n\n## Quick revision\n- Terminating or repeating decimal: rational. Non-terminating, non-repeating: irrational.\n- Every point on the number line is a real number.\n",
+      "isPublished": true,
+      "updatedDate": "2026-12-08",
+      "titleHi": "संख्या पद्धति",
+      "summaryHi": "प्राकृत, पूर्ण, पूर्णांक, परिमेय और अपरिमेय संख्याएँ, दशमलव, और घातांक के नियम।",
+      "bodyHi": "## मुख्य विचार\nस्कूल में मिलने वाली हर संख्या **संख्या रेखा** पर होती है। वास्तविक संख्याओं के दो परिवार हैं: **परिमेय** संख्याएँ, जिन्हें p/q के रूप में लिखा जा सकता है, और **अपरिमेय** संख्याएँ, जिन्हें नहीं लिखा जा सकता।\n\n## मुख्य बिंदु\n- प्राकृत संख्याएँ N = {1, 2, 3, …}; पूर्ण संख्याएँ W = {0, 1, 2, …}; पूर्णांक Z = {…, −2, −1, 0, 1, 2, …}।\n- **परिमेय:** p/q, जहाँ p, q पूर्णांक हैं और q ≠ 0। इसका दशमलव या तो **सांत** होता है (3/8 = 0.375) या **आवर्ती** (1/3 = 0.333…)।\n- **अपरिमेय:** दशमलव न कभी खत्म होता है, न दोहराता है, जैसे √2, √3 और π।\n- किन्हीं दो परिमेय संख्याओं के बीच अनंत परिमेय संख्याएँ होती हैं।\n\n## आवर्ती दशमलव को p/q में लिखना\n0.474747… को भिन्न में लिखिए।\n1. मान लीजिए x = 0.4747…\n2. दो अंक दोहराते हैं, इसलिए 100 से गुणा करें: 100x = 47.4747…\n3. घटाएँ: 99x = 47, अतः x = **47/99**।\n\n## घातांक के नियम\n| नियम | उदाहरण |\n| --- | --- |\n| aᵐ × aⁿ = aᵐ⁺ⁿ | 2³ × 2² = 2⁵ |\n| aᵐ ÷ aⁿ = aᵐ⁻ⁿ | 5⁶ ÷ 5² = 5⁴ |\n| (aᵐ)ⁿ = aᵐⁿ | (3²)³ = 3⁶ |\n| a⁰ = 1 | 7⁰ = 1 |\n| a^(1/n) = ⁿ√a | 8^(1/3) = 2 |\n\n## हर का परिमेयीकरण\n1/(√5 + √2): अंश और हर को (√5 − √2) से गुणा करें, उत्तर **(√5 − √2)/3**।\n\n> **टिप:** परिमेयीकरण के लिए उसी व्यंजक से गुणा करें जिसमें बीच का चिह्न बदल दिया गया हो।\n\n## आम गलतियाँ\n- 22/7 को π कहना। 22/7 परिमेय है; π अपरिमेय है।\n- √(a + b) = √a + √b लिखना। यह गलत है; a = 9, b = 16 लेकर देखें।\n\n## त्वरित दोहराव\n- सांत या आवर्ती दशमलव: परिमेय। असांत और अनावर्ती: अपरिमेय।\n- संख्या रेखा का हर बिंदु एक वास्तविक संख्या है।"
+    },
+    {
+      "id": "note-class-9-polynomials",
+      "slug": "class-9-polynomials",
+      "grade": "9",
+      "chapter": 2,
+      "title": "Polynomials",
+      "summary": "Degree, zeroes, the Remainder and Factor Theorems, and the algebraic identities you will use every year.",
+      "body": "## The big idea\nA **polynomial** is an expression like 3x² − 5x + 2, made of terms with whole-number powers of x. Its **degree** is the highest power. A **zero** of p(x) is a value of x that makes p(x) = 0.\n\n## Key ideas\n- Degree 1: linear; degree 2: quadratic; degree 3: cubic.\n- **Remainder Theorem:** when p(x) is divided by (x − a), the remainder is p(a).\n- **Factor Theorem:** (x − a) is a factor of p(x) exactly when p(a) = 0.\n\n## Identities to know\n- (a + b)² = a² + 2ab + b²  and  (a − b)² = a² − 2ab + b²\n- a² − b² = (a + b)(a − b)\n- (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca\n- (a + b)³ = a³ + b³ + 3ab(a + b)\n- a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca)\n- If a + b + c = 0, then **a³ + b³ + c³ = 3abc**.\n\n## Worked example\nIs (x − 2) a factor of x³ − 3x² + 4?\n1. Put x = 2: 8 − 12 + 4 = 0.\n2. p(2) = 0, so **yes**, (x − 2) is a factor.\n\n> **Tip:** To factorise a cubic, try small values like ±1, ±2 to find one zero, then divide.\n\n## Common mistakes\n- Writing (a + b)² = a² + b² and forgetting 2ab.\n- Calling √x + 1 a polynomial. The power of x is 1/2, which is not a whole number.\n\n## Quick revision\n- p(a) is the remainder on dividing by (x − a).\n- p(a) = 0 means (x − a) is a factor.\n",
+      "isPublished": true,
+      "updatedDate": "2026-12-08",
+      "titleHi": "बहुपद",
+      "summaryHi": "घात, शून्यक, शेषफल और गुणनखंड प्रमेय, और वे बीजीय सर्वसमिकाएँ जो हर साल काम आती हैं।",
+      "bodyHi": "## मुख्य विचार\n**बहुपद** 3x² − 5x + 2 जैसा व्यंजक है, जिसमें x की घातें पूर्ण संख्याएँ होती हैं। सबसे बड़ी घात उसकी **घात** है। p(x) का **शून्यक** x का वह मान है जिससे p(x) = 0 हो जाए।\n\n## मुख्य बिंदु\n- घात 1: रैखिक; घात 2: द्विघात; घात 3: त्रिघात।\n- **शेषफल प्रमेय:** p(x) को (x − a) से भाग देने पर शेषफल p(a) होता है।\n- **गुणनखंड प्रमेय:** (x − a), p(x) का गुणनखंड तभी है जब p(a) = 0।\n\n## याद रखने योग्य सर्वसमिकाएँ\n- (a + b)² = a² + 2ab + b²  और  (a − b)² = a² − 2ab + b²\n- a² − b² = (a + b)(a − b)\n- (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca\n- (a + b)³ = a³ + b³ + 3ab(a + b)\n- a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca)\n- यदि a + b + c = 0, तो **a³ + b³ + c³ = 3abc**।\n\n## हल किया हुआ उदाहरण\nक्या (x − 2), x³ − 3x² + 4 का गुणनखंड है?\n1. x = 2 रखें: 8 − 12 + 4 = 0।\n2. p(2) = 0, अतः **हाँ**, (x − 2) एक गुणनखंड है।\n\n> **टिप:** त्रिघात के गुणनखंड के लिए ±1, ±2 जैसे छोटे मान रखकर एक शून्यक खोजें, फिर भाग दें।\n\n## आम गलतियाँ\n- (a + b)² = a² + b² लिखना और 2ab भूल जाना।\n- √x + 1 को बहुपद कहना। x की घात 1/2 है, जो पूर्ण संख्या नहीं।\n\n## त्वरित दोहराव\n- (x − a) से भाग देने पर शेषफल p(a)।\n- p(a) = 0 का अर्थ है (x − a) गुणनखंड है।"
+    },
+    {
+      "id": "note-class-9-lines-and-angles",
+      "slug": "class-9-lines-and-angles",
+      "grade": "9",
+      "chapter": 6,
+      "title": "Lines and Angles",
+      "summary": "Pairs of angles, parallel lines cut by a transversal, and the angle sum of a triangle.",
+      "body": "## The big idea\nWhen lines meet, the angles they make follow a few simple rules. Learn these rules and almost every angle question becomes a short chain of reasons.\n\n## Pairs of angles\n- **Complementary:** sum 90°. **Supplementary:** sum 180°.\n- **Linear pair:** two adjacent angles on a straight line; they add up to 180°.\n- **Vertically opposite angles** are equal.\n\n## Parallel lines and a transversal\nWhen a transversal cuts two parallel lines:\n- Corresponding angles are equal.\n- Alternate interior angles are equal.\n- Interior angles on the same side add up to 180°.\nThe converse is also true: if any one of these holds, the lines are parallel.\n\n## Triangles\n- The angles of a triangle add up to **180°**.\n- An **exterior angle** equals the sum of the two interior opposite angles.\n\n## Worked example\nIn a triangle, one exterior angle is 110° and one interior opposite angle is 45°. Find the other interior opposite angle.\n1. Exterior angle = sum of interior opposite angles.\n2. 110° = 45° + x, so x = **65°**.\n\n> **Tip:** Write the reason next to every step, for example \"vertically opposite angles\" or \"alternate angles\". Board marks are given for the reasons.\n\n## Common mistakes\n- Using alternate-angle rules when the lines are not parallel.\n- Mixing up complementary (90°) and supplementary (180°).\n\n## Quick revision\n- Linear pair: 180°. Vertically opposite: equal.\n- Parallel lines: corresponding and alternate angles equal; co-interior angles 180°.\n",
+      "isPublished": true,
+      "updatedDate": "2026-12-08",
+      "titleHi": "रेखाएँ और कोण",
+      "summaryHi": "कोणों के युग्म, तिर्यक रेखा द्वारा काटी गई समांतर रेखाएँ, और त्रिभुज के कोणों का योग।",
+      "bodyHi": "## मुख्य विचार\nजब रेखाएँ मिलती हैं, तो उनसे बने कोण कुछ आसान नियमों का पालन करते हैं। ये नियम सीख लें तो कोण का लगभग हर प्रश्न कारणों की एक छोटी श्रृंखला बन जाता है।\n\n## कोणों के युग्म\n- **पूरक:** योग 90°। **संपूरक:** योग 180°।\n- **रैखिक युग्म:** सरल रेखा पर दो आसन्न कोण; इनका योग 180° होता है।\n- **शीर्षाभिमुख कोण** बराबर होते हैं।\n\n## समांतर रेखाएँ और तिर्यक रेखा\nजब कोई तिर्यक रेखा दो समांतर रेखाओं को काटती है:\n- संगत कोण बराबर होते हैं।\n- एकांतर अंतः कोण बराबर होते हैं।\n- तिर्यक रेखा के एक ही ओर के अंतः कोणों का योग 180° होता है।\nइसका विलोम भी सत्य है: इनमें से कोई एक भी सही हो, तो रेखाएँ समांतर हैं।\n\n## त्रिभुज\n- त्रिभुज के कोणों का योग **180°** होता है।\n- **बहिष्कोण** दोनों अंतःसम्मुख कोणों के योग के बराबर होता है।\n\n## हल किया हुआ उदाहरण\nकिसी त्रिभुज का एक बहिष्कोण 110° और एक अंतःसम्मुख कोण 45° है। दूसरा अंतःसम्मुख कोण ज्ञात कीजिए।\n1. बहिष्कोण = अंतःसम्मुख कोणों का योग।\n2. 110° = 45° + x, अतः x = **65°**।\n\n> **टिप:** हर स्टेप के साथ कारण लिखें, जैसे \"शीर्षाभिमुख कोण\" या \"एकांतर कोण\"। बोर्ड में अंक कारणों के मिलते हैं।\n\n## आम गलतियाँ\n- रेखाएँ समांतर न होने पर भी एकांतर कोण का नियम लगाना।\n- पूरक (90°) और संपूरक (180°) को उलझाना।\n\n## त्वरित दोहराव\n- रैखिक युग्म: 180°। शीर्षाभिमुख: बराबर।\n- समांतर रेखाएँ: संगत और एकांतर कोण बराबर; एक ओर के अंतः कोण 180°।"
+    },
+    {
+      "id": "note-class-9-herons-formula",
+      "slug": "class-9-herons-formula",
+      "grade": "9",
+      "chapter": 10,
+      "title": "Heron's Formula",
+      "summary": "Finding the area of any triangle when you know only its three sides.",
+      "body": "## The big idea\nArea = ½ × base × height works only when you know the height. **Heron's formula** gives the area of any triangle from its three sides alone.\n\n## The formula\nFor a triangle with sides a, b and c:\n- Semi-perimeter **s = (a + b + c)/2**\n- Area = **√[s(s − a)(s − b)(s − c)]**\n\n## Worked example\nFind the area of a triangle with sides 13 cm, 14 cm and 15 cm.\n1. s = (13 + 14 + 15)/2 = 21.\n2. s − a = 8, s − b = 7, s − c = 6.\n3. Area = √(21 × 8 × 7 × 6) = √7056 = **84 cm²**.\n\n## Using it for a quadrilateral\nSplit the quadrilateral along a diagonal into two triangles, find each area with Heron's formula, and add them.\n\n> **Tip:** Before taking the square root, break the product into prime factors. √(21 × 8 × 7 × 6) = √(2⁴ × 3² × 7²) = 2² × 3 × 7 = 84.\n\n## Common mistakes\n- Using the full perimeter instead of the semi-perimeter s.\n- Multiplying out large numbers before simplifying, which leads to calculation errors.\n\n## Quick revision\n- s = (a + b + c)/2.\n- Area = √[s(s − a)(s − b)(s − c)].\n- Equilateral triangle of side a: area = (√3/4)a².\n",
+      "isPublished": true,
+      "updatedDate": "2026-12-08",
+      "titleHi": "हीरोन का सूत्र",
+      "summaryHi": "किसी भी त्रिभुज का क्षेत्रफल निकालना जब केवल उसकी तीनों भुजाएँ पता हों।",
+      "bodyHi": "## मुख्य विचार\nक्षेत्रफल = ½ × आधार × ऊँचाई तभी काम करता है जब ऊँचाई पता हो। **हीरोन का सूत्र** केवल तीनों भुजाओं से किसी भी त्रिभुज का क्षेत्रफल देता है।\n\n## सूत्र\nभुजाओं a, b और c वाले त्रिभुज के लिए:\n- अर्धपरिमाप **s = (a + b + c)/2**\n- क्षेत्रफल = **√[s(s − a)(s − b)(s − c)]**\n\n## हल किया हुआ उदाहरण\n13 cm, 14 cm और 15 cm भुजाओं वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।\n1. s = (13 + 14 + 15)/2 = 21।\n2. s − a = 8, s − b = 7, s − c = 6।\n3. क्षेत्रफल = √(21 × 8 × 7 × 6) = √7056 = **84 cm²**।\n\n## चतुर्भुज के लिए प्रयोग\nचतुर्भुज को एक विकर्ण से दो त्रिभुजों में बाँटें, हर एक का क्षेत्रफल हीरोन के सूत्र से निकालें और जोड़ दें।\n\n> **टिप:** वर्गमूल लेने से पहले गुणनफल को अभाज्य गुणनखंडों में तोड़ें। √(21 × 8 × 7 × 6) = √(2⁴ × 3² × 7²) = 2² × 3 × 7 = 84।\n\n## आम गलतियाँ\n- अर्धपरिमाप s की जगह पूरा परिमाप लेना।\n- सरल करने से पहले बड़ी संख्याओं का गुणा कर देना, जिससे गणना की गलतियाँ होती हैं।\n\n## त्वरित दोहराव\n- s = (a + b + c)/2।\n- क्षेत्रफल = √[s(s − a)(s − b)(s − c)]।\n- भुजा a वाला समबाहु त्रिभुज: क्षेत्रफल = (√3/4)a²।"
+    },
     {
       "id": "note-class-10-real-numbers",
       "slug": "class-10-real-numbers",

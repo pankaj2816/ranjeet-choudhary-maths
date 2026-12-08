@@ -1,6 +1,6 @@
 export type SubjectType = 'Algebra' | 'Calculus' | 'Geometry & Trigonometry' | 'Statistics & Probability' | 'Mathematics';
 
-export type ClassLevel = 'Class 10' | 'Class 11' | 'Class 12' | 'JEE Main' | 'All Classes';
+export type ClassLevel = 'Class 9' | 'Class 10' | 'Class 11' | 'Class 12' | 'JEE Main' | 'All Classes';
 
 export type NoticeCategory = 
   | 'Important Notice' 
@@ -208,7 +208,7 @@ export interface Testimonial {
 export interface ConceptNote {
   id: string;
   slug: string;
-  /** '10', '11' or '12' */
+  /** '9', '10', '11' or '12' */
   grade: string;
   chapter: number;
   title: string;

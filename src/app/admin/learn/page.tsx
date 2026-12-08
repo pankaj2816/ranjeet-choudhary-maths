@@ -286,7 +286,7 @@ export default function AdminLearnPage() {
                 <label className="block text-sm text-slate-300">
                   Class
                   <select className={`${input} mt-1.5`} value={note.grade} onChange={(e) => setNote({ ...note, grade: e.target.value })}>
-                    {['10', '11', '12'].map((g) => (
+                    {['9', '10', '11', '12'].map((g) => (
                       <option key={g} value={g}>Class {g}</option>
                     ))}
                   </select>

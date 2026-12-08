@@ -78,7 +78,7 @@ export default function AdminSettingsPage() {
             Website & Profile Settings
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 mt-1">
-            The strip at the top of the site, teacher profile, coaching centres and contact details.
+            The strip at the top of the site, teacher profile, schools and contact details.
           </p>
         </div>
       </div>
@@ -209,7 +209,7 @@ export default function AdminSettingsPage() {
               onChange={(e) => setSettings({ ...settings, bioShort: e.target.value })}
               className="w-full px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs sm:text-sm text-white resize-none"
             ></textarea>
-            <p className="mt-1 text-[11px] text-slate-500">The number of coaching centres is counted automatically from the list below.</p>
+            <p className="mt-1 text-[11px] text-slate-500">The number of schools and institutes is counted automatically from the list below.</p>
           </div>
 
           <HindiFields
@@ -230,7 +230,7 @@ export default function AdminSettingsPage() {
               <Building2 className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="text-base font-bold text-white">Coaching Centers Information (3 Centers)</h3>
+              <h3 className="text-base font-bold text-white">Schools & Institutes (where you teach)</h3>
               <p className="text-xs text-slate-400">Manage names, addresses, and schedules for your active teaching centers.</p>
             </div>
           </div>
@@ -239,7 +239,7 @@ export default function AdminSettingsPage() {
             {settings.coachingCenters?.map((center, idx) => (
               <div key={center.id} className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
                 <span className="text-xs font-bold uppercase tracking-wider text-cyan-400 block">
-                  Coaching Center #{idx + 1}
+                  School / Institute #{idx + 1}
                 </span>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

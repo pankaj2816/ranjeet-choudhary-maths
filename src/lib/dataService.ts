@@ -476,7 +476,7 @@ export async function saveMessage(item: Partial<ContactMessage>): Promise<Contac
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify({
-      _subject: `New enquiry: ${item.subject || 'Maths batch'} — ${item.name || 'Student'}`,
+      _subject: `New enquiry: ${item.subject || 'Maths'} — ${item.name || 'Student'}`,
       _template: 'table',
       _honey: '',
       _replyto: item.email || '',

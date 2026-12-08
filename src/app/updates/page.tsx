@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, Suspense } from 'react';
-import { useSearchParams } from 'next/navigation';
+import React, { useState, useEffect, useMemo } from 'react';
+import { useQuery, QueryParamsBoundary } from '@/lib/queryParams';
 import { ArrowRight, Paperclip } from 'lucide-react';
 import { NoticeUpdate } from '@/lib/types';
 import { initialDatabase } from '@/data/initialData';
@@ -33,7 +33,7 @@ function splitDate(iso: string, isHi: boolean) {
 function UpdatesContent() {
   const { t, L, isHi, pick } = useLanguage();
   const { showToast } = useToast();
-  const searchParams = useSearchParams();
+  const searchParams = useQuery();
   const tax = initialDatabase.taxonomies;
 
   const [updates, setUpdates] = useState<NoticeUpdate[]>(initialDatabase.updates);
@@ -184,8 +184,8 @@ function UpdatesContent() {
 
 export default function UpdatesPage() {
   return (
-    <Suspense fallback={<div className="min-h-[60vh]" />}>
+    <QueryParamsBoundary>
       <UpdatesContent />
-    </Suspense>
+    </QueryParamsBoundary>
   );
 }

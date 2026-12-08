@@ -37,7 +37,7 @@ export default function ClassesSection() {
           <p className="lg:col-span-5 text-[1.02rem] leading-relaxed text-muted">{t.classes.chooseSub}</p>
         </div>
 
-        <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div className="mt-12 grid grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
           {CLASS_LIST.map((c) => {
             const count =
               materials.filter((m) => belongsToClass(m.className, c.level)).length +
@@ -71,7 +71,7 @@ export default function ClassesSection() {
           })}
           <Link
             href="/videos"
-            className="group relative flex flex-col justify-between min-h-[150px] sm:min-h-[220px] p-5 sm:p-7 bg-accent border border-accent rounded-xl text-white hover:bg-accent-deep hover:shadow-xl transition-all"
+            className="group relative col-span-2 lg:col-span-1 flex flex-col justify-between min-h-[150px] sm:min-h-[220px] p-5 sm:p-7 bg-accent border border-accent rounded-xl text-white hover:bg-accent-deep hover:shadow-xl transition-all"
           >
             <div>
               <p className="text-sm text-white/80">{L('Watch & learn', 'देखें और सीखें')}</p>

@@ -40,6 +40,7 @@ const CATEGORIES: NoticeCategory[] = [
 
 const CLASSES: ClassLevel[] = [
   'All Classes',
+  'Class 9',
   'Class 10',
   'Class 11',
   'Class 12',
@@ -452,6 +453,7 @@ export default function AdminUpdatesPage() {
                     className="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs sm:text-sm text-white focus:outline-none focus:ring-2 focus:ring-cyan-500"
                   >
                     <option value="All Classes">All Classes / Centers</option>
+                    <option value="Class 9">Class 9</option>
                     <option value="Class 10">Class 10</option>
                     <option value="Class 11">Class 11</option>
                     <option value="Class 12">Class 12</option>

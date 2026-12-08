@@ -27,6 +27,7 @@ const SUBJECTS: SubjectType[] = [
 ];
 
 const CLASSES: ClassLevel[] = [
+  'Class 9',
   'Class 10',
   'Class 11',
   'Class 12',

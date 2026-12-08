@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, Suspense } from 'react';
-import { useSearchParams } from 'next/navigation';
+import React, { useState, useEffect, useMemo } from 'react';
+import { useQuery, QueryParamsBoundary } from '@/lib/queryParams';
 import { ArrowDown, ArrowRight, Eye } from 'lucide-react';
 import { QuestionPaper, SolutionItem } from '@/lib/types';
 import { initialDatabase } from '@/data/initialData';
@@ -25,7 +25,7 @@ import {
 function QuestionPapersContent() {
   const { t, L, isHi, pick } = useLanguage();
   const { showToast } = useToast();
-  const searchParams = useSearchParams();
+  const searchParams = useQuery();
   const tax = initialDatabase.taxonomies;
 
   const [papers, setPapers] = useState<QuestionPaper[]>(initialDatabase.questionPapers);
@@ -217,8 +217,8 @@ function QuestionPapersContent() {
 
 export default function QuestionPapersPage() {
   return (
-    <Suspense fallback={<div className="min-h-[60vh]" />}>
+    <QueryParamsBoundary>
       <QuestionPapersContent />
-    </Suspense>
+    </QueryParamsBoundary>
   );
 }

@@ -25,7 +25,7 @@ export default function SiteMapView() {
         { href: '/about', label: L('About Ranjeet Sir', 'रणजीत सर का परिचय') },
         { href: '/subjects', label: L('Subjects', 'विषय') },
         { href: '/updates', label: L('Notice board', 'नोटिस बोर्ड') },
-        { href: '/contact', label: L('Contact & admission enquiry', 'संपर्क और प्रवेश पूछताछ') },
+        { href: '/contact', label: L('Contact Ranjeet Sir', 'रणजीत सर से संपर्क') },
         { href: '/search', label: L('Search', 'खोजें') },
       ],
     },

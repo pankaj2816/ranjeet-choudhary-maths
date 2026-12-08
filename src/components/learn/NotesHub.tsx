@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
+import { useQuery } from '@/lib/queryParams';
 import { ArrowRight } from 'lucide-react';
 import { ConceptNote } from '@/lib/types';
 import { initialDatabase } from '@/data/initialData';
@@ -12,7 +12,7 @@ import { useLanguage } from '@/context/LanguageContext';
 
 export default function NotesHub() {
   const { L, pick } = useLanguage();
-  const params = useSearchParams();
+  const params = useQuery();
   const [notes, setNotes] = useState<ConceptNote[]>(initialDatabase.conceptNotes || []);
   const [query, setQuery] = useState('');
 

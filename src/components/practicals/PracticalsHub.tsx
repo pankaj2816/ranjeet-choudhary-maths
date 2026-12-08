@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { useSearchParams } from 'next/navigation';
+import { useQuery } from '@/lib/queryParams';
 import { Practical } from '@/lib/types';
 import { initialDatabase } from '@/data/initialData';
 import { getPracticals } from '@/lib/dataService';
@@ -13,7 +13,7 @@ import VideoModal from './VideoModal';
 
 export default function PracticalsHub() {
   const { L } = useLanguage();
-  const params = useSearchParams();
+  const params = useQuery();
   const [items, setItems] = useState<Practical[]>(initialDatabase.practicals || []);
   const [cls, setCls] = useState(params.get('class') || 'all');
   const [open, setOpen] = useState<Practical | null>(null);

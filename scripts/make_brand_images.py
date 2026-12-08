@@ -84,7 +84,7 @@ def share(path):
     d.text((151, 108), 'M A T H E M A T I C S', font=font('500', 14), fill=MUTED)
     # eyebrow
     d.line([(70, 233), (110, 233)], fill=BLUE, width=3)
-    d.text((124, 224), 'CLASS 10, 11 & 12 · BOARDS · JEE MAIN', font=font('500', 17), fill=MUTED)
+    d.text((124, 224), 'CLASS 9, 10, 11 & 12 · BOARDS · JEE MAIN', font=font('500', 17), fill=MUTED)
     d.text((66, 268), 'Learn Maths with', font=font('500', 72), fill=INK)
     d.text((66, 352), 'Ranjeet', font=font('500', 72), fill=BLUE)
     d.text((66, 436), 'Choudhary Sir', font=font('500', 72), fill=BLUE)

@@ -7,7 +7,7 @@ import { useToast } from '@/context/ToastContext';
 import { getPracticals, savePractical, deletePractical } from '@/lib/dataService';
 import { youtubeId, youtubeThumb, youtubeWatch } from '@/lib/youtube';
 
-const CLASSES: ClassLevel[] = ['All Classes', 'Class 10', 'Class 11', 'Class 12'];
+const CLASSES: ClassLevel[] = ['All Classes', 'Class 9', 'Class 10', 'Class 11', 'Class 12'];
 const EMPTY: Partial<Practical> = {
   title: '',
   titleHi: '',

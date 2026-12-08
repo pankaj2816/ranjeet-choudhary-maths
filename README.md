@@ -1,6 +1,6 @@
 # Ranjeet Choudhary — Mathematics
 
-Website and admin panel for Ranjeet Choudhary Sir, Mathematics teacher (B.Sc., B.Ed., M.Sc. Maths; Class 10, 11 and 12, Boards and JEE Main).
+Website and admin panel for Ranjeet Choudhary Sir, Mathematics teacher (B.Sc., B.Ed., M.Sc. Maths; Class 9, 10, 11 and 12, Boards and JEE Main).
 
 - **Live site:** https://pankaj2816.github.io/ranjeet-choudhary-maths/
 - **Admin panel:** https://pankaj2816.github.io/ranjeet-choudhary-maths/admin
@@ -47,6 +47,7 @@ Each class has its own page that collects everything tagged for it (notes, books
 
 | Class | Link to share |
 | :-- | :-- |
+| Class 9 | https://pankaj2816.github.io/ranjeet-choudhary-maths/class-9 |
 | Class 10 | https://pankaj2816.github.io/ranjeet-choudhary-maths/class-10 |
 | Class 11 | https://pankaj2816.github.io/ranjeet-choudhary-maths/class-11 |
 | Class 12 | https://pankaj2816.github.io/ranjeet-choudhary-maths/class-12 |

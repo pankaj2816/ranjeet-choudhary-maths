@@ -30,9 +30,9 @@ export default function AdminTeamPage() {
     name: '',
     role: 'Mathematics Teacher',
     designation: 'B.Sc., B.Ed., M.Sc. (Maths)',
-    specialization: 'Class 10, 11 & 12 Mathematics',
+    specialization: 'Class 9, 10, 11 & 12 Mathematics',
     experience: '5+ Years',
-    centers: 'Catalyst Career Institute, Apex Science Academy & Prerana Hub',
+    centers: 'Gayatri Shiksha Niketan, Poddar Institute & Vasundhra Senior Secondary School',
     image: '/images/ranjeet-photo.jpg',
     bio: '',
     email: '',
@@ -65,7 +65,7 @@ export default function AdminTeamPage() {
       designation: 'M.Sc. Mathematics, B.Ed.',
       specialization: 'Calculus & Algebra',
       experience: '5+ Years Experience',
-      centers: 'Catalyst, Apex & Prerana Centers',
+      centers: 'Gayatri Shiksha Niketan & Poddar Institute',
       image: '/images/ranjeet-photo.jpg',
       bio: '',
       email: '',
@@ -147,7 +147,7 @@ export default function AdminTeamPage() {
             Manage Teaching Portfolio & Gallery
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 mt-1">
-            Manage classroom photos, teaching highlights and specializations across your 3 coaching centers.
+            Manage classroom photos, teaching highlights and specializations across the schools and institutes you teach at.
           </p>
         </div>
 
@@ -338,11 +338,11 @@ export default function AdminTeamPage() {
 
               <div>
                 <label className="block text-xs font-bold text-slate-300 mb-1">
-                  Teaching Coaching Centers
+                  Schools & Institutes
                 </label>
                 <input
                   type="text"
-                  placeholder="e.g. Apex Science Academy & Catalyst Career Institute"
+                  placeholder="e.g. Poddar Institute, Laxmangarh"
                   value={formData.centers}
                   onChange={(e) => setFormData({ ...formData, centers: e.target.value })}
                   className="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white focus:outline-none focus:ring-2 focus:ring-indigo-500"

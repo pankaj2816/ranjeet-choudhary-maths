@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, Suspense } from 'react';
-import { useSearchParams } from 'next/navigation';
+import React, { useState, useEffect, useMemo } from 'react';
+import { useQuery, QueryParamsBoundary } from '@/lib/queryParams';
 import { ArrowDown, Eye } from 'lucide-react';
 import { StudyMaterial } from '@/lib/types';
 import { initialDatabase } from '@/data/initialData';
@@ -25,7 +25,7 @@ import {
 function StudyMaterialsContent() {
   const { t, L, isHi, pick } = useLanguage();
   const { showToast } = useToast();
-  const searchParams = useSearchParams();
+  const searchParams = useQuery();
   const tax = initialDatabase.taxonomies;
 
   const [materials, setMaterials] = useState<StudyMaterial[]>(initialDatabase.studyMaterials);
@@ -176,8 +176,8 @@ function StudyMaterialsContent() {
 
 export default function StudyMaterialsPage() {
   return (
-    <Suspense fallback={<div className="min-h-[60vh]" />}>
+    <QueryParamsBoundary>
       <StudyMaterialsContent />
-    </Suspense>
+    </QueryParamsBoundary>
   );
 }

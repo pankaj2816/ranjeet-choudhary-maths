@@ -1,6 +1,6 @@
 import { ClassLevel } from '@/lib/types';
 
-export type Grade = '10' | '11' | '12';
+export type Grade = '9' | '10' | '11' | '12';
 
 export interface ClassInfo {
   grade: Grade;
@@ -14,6 +14,27 @@ export interface ClassInfo {
 }
 
 export const CLASS_LIST: ClassInfo[] = [
+  {
+    grade: '9',
+    level: 'Class 9',
+    href: '/class-9',
+    course: 'Mathematics · Foundation',
+    courseHi: 'गणित · फ़ाउंडेशन',
+    chapters: [
+      { name: 'Number Systems', nameHi: 'संख्या पद्धति', key: 'number system' },
+      { name: 'Polynomials', nameHi: 'बहुपद', key: 'polynomial' },
+      { name: 'Coordinate Geometry', nameHi: 'निर्देशांक ज्यामिति', key: 'coordinate' },
+      { name: 'Linear Equations in Two Variables', nameHi: 'दो चरों वाले रैखिक समीकरण', key: 'linear equation' },
+      { name: "Introduction to Euclid's Geometry", nameHi: 'यूक्लिड की ज्यामिति का परिचय', key: 'euclid' },
+      { name: 'Lines and Angles', nameHi: 'रेखाएँ और कोण', key: 'angle' },
+      { name: 'Triangles', nameHi: 'त्रिभुज', key: 'triangle' },
+      { name: 'Quadrilaterals', nameHi: 'चतुर्भुज', key: 'quadrilateral' },
+      { name: 'Circles', nameHi: 'वृत्त', key: 'circle' },
+      { name: "Heron's Formula", nameHi: 'हीरोन का सूत्र', key: 'heron' },
+      { name: 'Surface Areas and Volumes', nameHi: 'पृष्ठीय क्षेत्रफल और आयतन', key: 'volume' },
+      { name: 'Statistics', nameHi: 'सांख्यिकी', key: 'statistic' },
+    ],
+  },
   {
     grade: '10',
     level: 'Class 10',

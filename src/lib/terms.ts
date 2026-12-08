@@ -12,6 +12,7 @@ const HI: Record<string, string> = {
   'Statistics & Probability': 'सांख्यिकी एवं प्रायिकता',
   Mathematics: 'गणित',
   // Classes
+  'Class 9': 'कक्षा 9',
   'Class 10': 'कक्षा 10',
   'Class 11': 'कक्षा 11',
   'Class 12': 'कक्षा 12',

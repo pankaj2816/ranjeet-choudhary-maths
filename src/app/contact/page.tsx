@@ -12,10 +12,10 @@ import SectionLabel from '@/components/home/premium/SectionLabel';
 
 const FAQS = [
   {
-    q: 'How can I join one of Ranjeet Sir’s batches?',
-    qHi: 'रणजीत सर के बैच में कैसे जुड़ें?',
-    a: 'Send an enquiry using the form on this page, or message on WhatsApp. You can also visit any of the coaching centres listed here during class hours to ask about batch timings and seats.',
-    aHi: 'इस पेज के फ़ॉर्म से पूछताछ भेजें, या WhatsApp पर संदेश करें। बैच के समय और सीटों के बारे में पूछने के लिए आप कक्षा के समय यहाँ दिए किसी भी कोचिंग सेंटर पर भी आ सकते हैं।',
+    q: 'Where does Ranjeet Sir teach?',
+    qHi: 'रणजीत सर कहाँ पढ़ाते हैं?',
+    a: 'He teaches Mathematics at Gayatri Shiksha Niketan (Nagar, Deeg), Poddar Institute (Laxmangarh, Alwar) and Vasundhra Senior Secondary School (Barodamev, Alwar) in Rajasthan. Anyone can send him a message using the form on this page or on WhatsApp.',
+    aHi: 'वे राजस्थान में गायत्री शिक्षा निकेतन (नगर, डीग), पोद्दार इंस्टीट्यूट (लक्ष्मणगढ़, अलवर) और वसुंधरा सीनियर सेकेंडरी स्कूल (बड़ौदामेव, अलवर) में गणित पढ़ाते हैं। कोई भी इस पेज के फ़ॉर्म या WhatsApp से उन्हें संदेश भेज सकता है।',
   },
   {
     q: 'Are there separate doubt-clearing sessions?',
@@ -38,6 +38,7 @@ const FAQS = [
 ];
 
 const CLASS_OPTIONS = [
+  ['Class 9', 'Class 9', 'कक्षा 9'],
   ['Class 10', 'Class 10', 'कक्षा 10'],
   ['Class 11', 'Class 11', 'कक्षा 11'],
   ['Class 12', 'Class 12', 'कक्षा 12'],
@@ -46,11 +47,10 @@ const CLASS_OPTIONS = [
 ];
 
 const TOPIC_OPTIONS = [
-  ['Batch admission', 'बैच में प्रवेश'],
-  ['Batch timings & fees', 'बैच का समय और फ़ीस'],
-  ['Free demo class', 'मुफ़्त डेमो क्लास'],
-  ['Test series', 'टेस्ट सीरीज़'],
-  ['Doubt / study help', 'डाउट / पढ़ाई में मदद'],
+  ['Doubt in a chapter', 'किसी अध्याय में डाउट'],
+  ['Notes / study material', 'नोट्स / अध्ययन सामग्री'],
+  ['Question paper or solution', 'प्रश्न पत्र या हल'],
+  ['Guidance for exams', 'परीक्षा के लिए मार्गदर्शन'],
   ['Other', 'अन्य'],
 ];
 
@@ -78,7 +78,7 @@ export default function ContactPage() {
     email: '',
     phone: '',
     studentClass: 'Class 12',
-    subject: 'Batch admission',
+    subject: 'Doubt in a chapter',
     message: '',
   });
 

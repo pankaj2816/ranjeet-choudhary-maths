@@ -1,16 +1,14 @@
 import type { Metadata } from 'next';
-import { Suspense } from 'react';
+import { pageMeta } from '@/lib/seo';
+import { QueryParamsBoundary } from '@/lib/queryParams';
 import NotesHub from '@/components/learn/NotesHub';
 
-export const metadata: Metadata = {
-  title: 'Concept Notes | Ranjeet Choudhary Sir',
-  description: 'Simple, concept-first maths notes for Class 10, 11 and 12 chapters.',
-};
+export const metadata: Metadata = pageMeta('/notes', 'Maths Concept Notes: Class 9, 10, 11 & 12 | Ranjeet Choudhary Sir', 'Free, concept-first Maths notes for Class 9, 10, 11 and 12 (NCERT, CBSE, RBSE) in English and Hindi, with worked examples and common mistakes.');
 
 export default function NotesPage() {
   return (
-    <Suspense fallback={<div className="min-h-[60vh]" />}>
+    <QueryParamsBoundary>
       <NotesHub />
-    </Suspense>
+    </QueryParamsBoundary>
   );
 }
